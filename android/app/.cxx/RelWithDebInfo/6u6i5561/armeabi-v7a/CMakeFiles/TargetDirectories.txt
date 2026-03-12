@@ -1,0 +1,2 @@
+D:/Flutter Projects/ai_chat_generate_image_translatelanguage/android/app/.cxx/RelWithDebInfo/6u6i5561/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Flutter Projects/ai_chat_generate_image_translatelanguage/android/app/.cxx/RelWithDebInfo/6u6i5561/armeabi-v7a/CMakeFiles/rebuild_cache.dir
